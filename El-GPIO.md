@@ -1,5 +1,3 @@
-# El GPIO
-
 EL GPIO son los pines de la RaspberryPi. Estos pines tienen dos formas para ser nombrados. 
 * Numeros en la tarjeta (específico por modelo de Raspberry)
 * Números Broadcom, nombrados así por el fabricante (genérico).
